@@ -1,0 +1,14 @@
+# Node.js
+node_modules/
+
+# Rust/Cargo
+target/
+
+# Secrets and environment files
+.env
+
+# Temporary and lock files
+*.log
+*.tmp
+Cargo.lock
+package-lock.json

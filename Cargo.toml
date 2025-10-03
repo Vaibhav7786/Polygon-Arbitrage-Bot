@@ -1,0 +1,13 @@
+[package]
+name = "Polygon-Arbitrage-Bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ethers = "2.0"        # For interacting with Polygon RPC + smart contracts
+tokio = { version = "1", features = ["full"] } # Async runtime
+serde = { version = "1", features = ["derive"] } # JSON parsing
+serde_json = "1.0"
+reqwest = "0.11"      # HTTP requests (if needed for APIs)
+dotenv = "0.15"       # For environment variables (RPC URLs, keys)
+color-eyre = "0.6"
